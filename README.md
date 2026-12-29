@@ -14,3 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Welcome to my page!
+I'm Wisnu, a lifelong learner from  Indonesia.
+
+- 🔭 I’m currently building and learning about AI, systems, and everything in between.
+- 🌱 Previously, I spent 10 years in marketing and startups, mainly working on a two-sided marketplace product.
+- 🎯 My goal is to showcase my open-source projects and practice technical skills.
+- 👯 If you are into marketing (tech) and revops, then we'll get along!
+
+If you want to reach out: wisnu.adryan@binus.ac.id
+
+
+--
+PS: I'm applying a self-updating README.md just for fun; therefore, you might see different content the next time you visit my profile page. 
